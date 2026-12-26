@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "undici": "^7.28.0",
+    "undici": "^7.30.4",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
